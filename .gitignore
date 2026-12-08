@@ -1,0 +1,19 @@
+# build
+build/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.exe
+!assets/*.exe
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+CMakeUserPresets.json
+
+# SO
+Thumbs.db
+.DS_Store
